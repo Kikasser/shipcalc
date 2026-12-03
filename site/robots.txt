@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shipcalc-98u.pages.dev/sitemap.xml
