@@ -1,0 +1,3 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const path=require('node:path');const context={module:{exports:{}},console};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../site/inventory-carrying-cost.js'),'utf8'),context);const {calculate}=context.module.exports;
+const v={units:1000,unit:20,capital:8,storage:1800,risk:3,days:30,sales:4000};assert.equal(calculate(v)[2],4000);assert.equal(calculate(v)[4],1);assert.equal(calculate({...v,sales:0})[4],null);assert.equal(calculate({...v,units:-1}),null);
+console.log("inventory-carrying-cost regression passed");
