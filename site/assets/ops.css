@@ -16,3 +16,8 @@ input,select,textarea{background:#171619;border:1px solid #666469;color:var(--po
 @media(max-width:900px){.hero>.wrap{grid-template-columns:1fr}.ops-guide-grid,.ops-studios,.catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.top .wrap{flex-wrap:wrap;padding-block:12px;gap:12px}.ops-nav{order:3;width:100%}.ops-menu{max-width:90vw}}
 @media(max-width:560px){.ops-guide-grid,.ops-studios,.catalog,.ops-list{grid-template-columns:1fr}.ops-kpis{grid-template-columns:1fr}.ops-nav{gap:5px}.ops-nav summary{font-size:.76rem;padding:7px}.ops-menu{min-width:145px}.ops-nav>a{font-size:.75rem}.hero h1{font-size:2.7rem}.hero>.wrap{padding-block:30px}.ops-section{padding-block:25px}}
 @media print{html,body{background:#fff!important;color:#111!important;color-scheme:light}.top,.footer,.actions,.ops-nav,.ops-status{display:none!important}.panel,.article,.ops-guide,.metric,.metric.primary,.formula,.ops-table th,input{background:#fff!important;color:#111!important;box-shadow:none!important;border-color:#aaa!important}.metric strong,.metric.primary strong,.metric span,.small,.ops-note,.tool-heading p{color:#111!important}.ops-table-wrap{overflow:visible}}
+
+/* Accessible red accent, heading and footer contact targets. */
+.ops-overline{color:#ff7774}
+.quick-head h2{font-size:1.2rem;line-height:1.12;letter-spacing:-.035em}
+.footer>a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:24px;margin-top:6px;padding:4px 0}
