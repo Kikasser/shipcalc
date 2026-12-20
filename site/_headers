@@ -4,3 +4,6 @@
   X-Frame-Options: SAMEORIGIN
 /assets/*
   Cache-Control: public, max-age=3600
+
+/amp/*
+  Cache-Control: public, no-transform
